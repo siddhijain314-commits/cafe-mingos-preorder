@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café mingo's | Campus Pre-Order</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky Header & Navigation -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="#top" class="brand-name">Café mingo's</a>
+            <button type="button" id="menuToggleBtn" class="menu-toggle">Menu</button>
+            <nav id="mainNav" class="nav-links">
+                <a href="#menu" class="nav-link active-page">Menu</a>
+                <a href="#cart-section" class="nav-link">Cart (<span id="navCartCount">0</span>)</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-box">
+                <h1 class="hero-title">Skip the Line at Café mingo's</h1>
+                <p class="hero-subtitle">Pre-order your favorite campus snacks, beverages, and meals online and pick them up fresh between classes.</p>
+                <a href="#menu" class="cta-button">Order Today</a>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-heading">Campus Menu</h2>
+                <p class="section-intro">Tap Add on any item to add it straight to your pre-order cart. Blurry menu board items are marked [TO REPLACE].</p>
+
+                <!-- Category Filter Buttons -->
+                <div class="category-filter-bar">
+                    <button type="button" class="filter-btn active-filter" data-category="all">All</button>
+                    <button type="button" class="filter-btn" data-category="hot-beverages">Hot Beverages</button>
+                    <button type="button" class="filter-btn" data-category="cold-beverages">Cold Beverages</button>
+                    <button type="button" class="filter-btn" data-category="maggi">Maggi</button>
+                    <button type="button" class="filter-btn" data-category="burgers">Burgers</button>
+                    <button type="button" class="filter-btn" data-category="rolls">Rolls</button>
+                    <button type="button" class="filter-btn" data-category="sandwiches-sub">Sandwiches &amp; Sub</button>
+                    <button type="button" class="filter-btn" data-category="pasta">Pasta</button>
+                    <button type="button" class="filter-btn" data-category="quick-bites">Quick Bites</button>
+                    <button type="button" class="filter-btn" data-category="momos">Momos</button>
+                </div>
+
+                <!-- Hot Beverages -->
+                <div class="menu-category" data-category="hot-beverages">
+                    <h3 class="category-title">Hot Beverages</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Coffee / Tea</h4>
+                            <p class="item-price">Rs. 12</p>
+                            <button type="button" class="add-btn" data-name="Coffee / Tea" data-price="12">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Lemon Tea / Green Tea</h4>
+                            <p class="item-price">Rs. 12</p>
+                            <button type="button" class="add-btn" data-name="Lemon Tea / Green Tea" data-price="12">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Hot Chocolate</h4>
+                            <p class="item-price">Rs. 25</p>
+                            <button type="button" class="add-btn" data-name="Hot Chocolate" data-price="25">Add</button>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Cold Beverages -->
+                <div class="menu-category" data-category="cold-beverages">
+                    <h3 class="category-title">Cold Beverages</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Lemon Ice Tea</h4>
+                            <p class="item-price">Rs. 35</p>
+                            <button type="button" class="add-btn" data-name="Lemon Ice Tea" data-price="35">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Cold Orange / Lemonade</h4>
+                            <p class="item-price">Rs. 35</p>
+                            <button type="button" class="add-btn" data-name="Cold Orange / Lemonade" data-price="35">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Cold Coffee</h4>
+                            <p class="item-price">Rs. 45</p>
+                            <button type="button" class="add-btn" data-name="Cold Coffee" data-price="45">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Cold Chocolate</h4>
+                            <p class="item-price">Rs. 45</p>
+                            <button type="button" class="add-btn" data-name="Cold Chocolate" data-price="45">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Cold Mochaccino</h4>
+                            <p class="item-price">Rs. 45</p>
+                            <button type="button" class="add-btn" data-name="Cold Mochaccino" data-price="45">Add</button>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Maggi -->
+                <div class="menu-category" data-category="maggi">
+                    <h3 class="category-title">Maggi</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Maggi (Masala)</h4>
+                            <p class="item-price">Rs. 35</p>
+                            <button type="button" class="add-btn" data-name="Maggi (Masala)" data-price="35">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Maggi (Extra Masala / Corn / Peri Peri)</h4>
+                            <p class="item-price">Rs. 45</p>
+                            <button type="button" class="add-btn" data-name="Maggi (Extra Masala / Corn / Peri Peri)" data-price="45">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Cheese Maggi</h4>
+                            <p class="item-price">Rs. 45</p>
+                            <button type="button" class="add-btn" data-name="Cheese Maggi" data-price="45">Add</button>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Burgers -->
+                <div class="menu-category" data-category="burgers">
+                    <h3 class="category-title">Burgers (Classic / With Cheese)</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Vada Pav</h4>
+                            <p class="item-price">Classic: Rs. 30 | Cheese: Rs. 40</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Vada Pav (Classic)" data-price="30">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Vada Pav (Cheese)" data-price="40">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Bun Samosa</h4>
+                            <p class="item-price">Classic: Rs. 40 | Cheese: Rs. 50</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Bun Samosa (Classic)" data-price="40">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Bun Samosa (Cheese)" data-price="50">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Peri Peri Bun Samosa</h4>
+                            <p class="item-price">Classic: Rs. 50 | Cheese: Rs. 60</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Peri Peri Bun Samosa (Classic)" data-price="50">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Peri Peri Bun Samosa (Cheese)" data-price="60">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Veg Burger</h4>
+                            <p class="item-price">Classic: Rs. 60 | Cheese: Rs. 70</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Veg Burger (Classic)" data-price="60">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Veg Burger (Cheese)" data-price="70">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Burger</h4>
+                            <p class="item-price">Classic: Rs. 70 | Cheese: Rs. 80</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Chicken Burger (Classic)" data-price="70">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Chicken Burger (Cheese)" data-price="80">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Barbeque Chicken Burger</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Barbeque Chicken Burger (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Barbeque Chicken Burger (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Crispy Chicken Burger</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Crispy Chicken Burger (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Crispy Chicken Burger (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Peri Peri Chicken Burger</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Peri Peri Chicken Burger (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Peri Peri Chicken Burger (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Kabab Burger</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Chicken Kabab Burger (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Chicken Kabab Burger (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Paneer Burger</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Paneer Burger (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Paneer Burger (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Rolls -->
+                <div class="menu-category" data-category="rolls">
+                    <h3 class="category-title">Rolls (Classic / With Cheese)</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Veg Roll</h4>
+                            <p class="item-price">Classic: Rs. 60 | Cheese: Rs. 70</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Veg Roll (Classic)" data-price="60">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Veg Roll (Cheese)" data-price="70">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Paneer Roll</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Paneer Roll (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Paneer Roll (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Roll</h4>
+                            <p class="item-price">Classic: Rs. 80 | Cheese: Rs. 90</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Chicken Roll (Classic)" data-price="80">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Chicken Roll (Cheese)" data-price="90">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Cheese Chicken Roll</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Cheese Chicken Roll (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Cheese Chicken Roll (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Barbeque Chicken Roll</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Barbeque Chicken Roll (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Barbeque Chicken Roll (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Peri Peri Chicken Roll</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Peri Peri Chicken Roll (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Peri Peri Chicken Roll (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Crispy Chicken Roll</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Crispy Chicken Roll (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Crispy Chicken Roll (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Kabab Roll</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Chicken Kabab Roll (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Chicken Kabab Roll (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Sandwiches & Sub -->
+                <div class="menu-category" data-category="sandwiches-sub">
+                    <h3 class="category-title">Sandwiches &amp; Sub (Classic / With Cheese)</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Veg Sandwich</h4>
+                            <p class="item-price">Classic: Rs. 60 | Cheese: Rs. 70</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Veg Sandwich (Classic)" data-price="60">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Veg Sandwich (Cheese)" data-price="70">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Corn Mayo Sandwich</h4>
+                            <p class="item-price">Rs. 60</p>
+                            <button type="button" class="add-btn" data-name="Corn Mayo Sandwich" data-price="60">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Corn Cheese Sandwich</h4>
+                            <p class="item-price">Rs. 70</p>
+                            <button type="button" class="add-btn" data-name="Corn Cheese Sandwich" data-price="70">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Paneer Sandwich</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Paneer Sandwich (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Paneer Sandwich (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Sandwich</h4>
+                            <p class="item-price">Classic: Rs. 80 | Cheese: Rs. 90</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Chicken Sandwich (Classic)" data-price="80">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Chicken Sandwich (Cheese)" data-price="90">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Barbeque / Peri Peri Chicken Sandwich</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Barbeque / Peri Peri Chicken Sandwich (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Barbeque / Peri Peri Chicken Sandwich (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Paneer Sub</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Paneer Sub (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Paneer Sub (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Barbeque / Peri Peri / Crispy Chicken Sub</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Barbeque / Peri Peri / Crispy Chicken Sub (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Barbeque / Peri Peri / Crispy Chicken Sub (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Kabab Sub</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Chicken Kabab Sub (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Chicken Kabab Sub (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-category" data-category="pasta">
+                    <h3 class="category-title">Pasta (Classic / With Cheese)</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Pasta Creamy Alfredo (White Sauce)</h4>
+                            <p class="item-price">Classic: Rs. 70 | Cheese: Rs. 80</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Pasta Creamy Alfredo (Classic)" data-price="70">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Pasta Creamy Alfredo (Cheese)" data-price="80">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Pasta Creamy Alfredo Chicken (White Sauce)</h4>
+                            <p class="item-price">Classic: Rs. 90 | Cheese: Rs. 100</p>
+                            <div class="card-actions">
+                                <button type="button" class="add-btn" data-name="Pasta Creamy Alfredo Chicken (Classic)" data-price="90">Add Classic</button>
+                                <button type="button" class="add-btn alt-btn" data-name="Pasta Creamy Alfredo Chicken (Cheese)" data-price="100">Add Cheese</button>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Peri Peri Mac n Cheese</h4>
+                            <p class="item-price">Rs. 90</p>
+                            <button type="button" class="add-btn" data-name="Peri Peri Mac n Cheese" data-price="90">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Peri Peri Mac n Cheese Chicken</h4>
+                            <p class="item-price">Rs. 110</p>
+                            <button type="button" class="add-btn" data-name="Peri Peri Mac n Cheese Chicken" data-price="110">Add</button>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Quick Bites -->
+                <div class="menu-category" data-category="quick-bites">
+                    <h3 class="category-title">Quick Bites</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Potato Pop</h4>
+                            <p class="item-price">Rs. 70</p>
+                            <button type="button" class="add-btn" data-name="Potato Pop" data-price="70">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">French Fries</h4>
+                            <p class="item-price">Rs. 60</p>
+                            <button type="button" class="add-btn" data-name="French Fries" data-price="60">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Peri Peri Fries</h4>
+                            <p class="item-price">Rs. 70</p>
+                            <button type="button" class="add-btn" data-name="Peri Peri Fries" data-price="70">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Jungli Fungli [TO REPLACE]</h4>
+                            <p class="item-price">Rs. 80</p>
+                            <button type="button" class="add-btn" data-name="Jungli Fungli" data-price="80">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Non Veg Jungli Fungli [TO REPLACE]</h4>
+                            <p class="item-price">Rs. 100</p>
+                            <button type="button" class="add-btn" data-name="Non Veg Jungli Fungli" data-price="100">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Chicken Popcorn</h4>
+                            <p class="item-price">Rs. 80</p>
+                            <button type="button" class="add-btn" data-name="Chicken Popcorn" data-price="80">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Veg Loaded [TO REPLACE]</h4>
+                            <p class="item-price">Rs. 60</p>
+                            <button type="button" class="add-btn" data-name="Veg Loaded" data-price="60">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Non Veg Loaded [TO REPLACE]</h4>
+                            <p class="item-price">Rs. 80</p>
+                            <button type="button" class="add-btn" data-name="Non Veg Loaded" data-price="80">Add</button>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Momos -->
+                <div class="menu-category" data-category="momos">
+                    <h3 class="category-title">Momos</h3>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h4 class="item-name">Veg / Chicken Momo</h4>
+                            <p class="item-price">Rs. 50</p>
+                            <button type="button" class="add-btn" data-name="Veg / Chicken Momo" data-price="50">Add</button>
+                        </article>
+                        <article class="menu-card">
+                            <h4 class="item-name">Veg / Chicken Momo Chat</h4>
+                            <p class="item-price">Rs. 60</p>
+                            <button type="button" class="add-btn" data-name="Veg / Chicken Momo Chat" data-price="60">Add</button>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart & Pre-Order Section -->
+        <section id="cart-section" class="cart-section">
+            <div class="container">
+                <h2 class="section-heading">Your Pre-Order Cart</h2>
+                <div class="cart-box">
+                    <div id="cartItemsContainer" class="cart-items-list">
+                        <p id="emptyCartMsg" class="empty-cart-msg">Your cart is empty. Tap "Add" on any item above to start your order.</p>
+                    </div>
+
+                    <div class="cart-summary-bar">
+                        <p class="cart-total-text">Total Amount: Rs. <span id="cartTotal">0</span></p>
+                        <button type="button" id="clearCartBtn" class="clear-btn">Clear Cart</button>
+                    </div>
+
+                    <!-- Pre-Order Checkout Form -->
+                    <form id="orderForm" action="mailto:[TO REPLACE]" class="order-form">
+                        <div class="form-group">
+                            <label for="studentName">Student Name</label>
+                            <input type="text" id="studentName" name="studentName" required minlength="2" maxlength="50">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentPhone">Phone Number</label>
+                            <input type="text" id="studentPhone" name="studentPhone" required minlength="10" maxlength="15">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pickupNotes">Pickup Time or Order Notes (e.g., 12:30 PM break, Veg/Chicken choice)</label>
+                            <input type="text" id="pickupNotes" name="pickupNotes" maxlength="100">
+                        </div>
+
+                        <button type="submit" id="placeOrderBtn" class="cta-button place-order-btn">Place Pre-Order</button>
+                    </form>
+
+                    <div id="orderConfirmation" class="order-confirmation hidden-box"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Contact Section -->
+        <section id="about" class="about-section">
+            <div class="container about-grid">
+                <article class="info-card">
+                    <h2 class="section-heading">About Café mingo's</h2>
+                    <p class="body-copy">Café mingo's has been serving college students on campus for 5 years with quick, pocket-friendly snacks, beverages, burgers, rolls, pasta, and momos.</p>
+                    <p class="body-copy">With this pre-order web app, students can pick their items before their break and collect their order hot and fresh without waiting in a queue.</p>
+                </article>
+
+                <article id="contact" class="info-card">
+                    <h2 class="section-heading">Contact &amp; Pickup Info</h2>
+                    <ul class="contact-list">
+                        <li><strong>Campus Location:</strong> [TO REPLACE]</li>
+                        <li><strong>Opening Hours:</strong> [TO REPLACE]</li>
+                        <li><strong>Phone Number:</strong> <a href="tel:[TO REPLACE]">[TO REPLACE]</a></li>
+                        <li><strong>Map Link:</strong> <a href="[TO REPLACE]">View on Campus Map</a></li>
+                    </ul>
+                    <a href="tel:[TO REPLACE]" class="cta-button call-cta">Call Us</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky Mobile Bottom Cart Bar -->
+    <div id="stickyCartBar" class="sticky-cart-bar">
+        <span>Items: <strong id="stickyCount">0</strong> | Total: Rs. <strong id="stickyTotal">0</strong></span>
+        <a href="#cart-section" class="sticky-view-btn">View Cart</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-brand">Café mingo's</p>
+            <p class="footer-text">Serving campus students for 5 years | Phone: [TO REPLACE]</p>
+            <p class="footer-text">Social Links: [TO REPLACE]</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

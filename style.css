@@ -1,0 +1,315 @@
+/*
+Color Palette for Café mingo's (Yellow, Orange, Red theme):
+- Main Warm Yellow: #FFC107
+- Vibrant Orange: #F57C00
+- Bold Red Accent: #C62828
+- Dark Red / Maroon: #8E0000
+- Neutral Light Background: #FFFDF7
+- Soft Card Surface: #FFF8E1
+- Dark Text: #221A14
+- Muted Text: #5C4938
+- Border Color: #E6CFA0
+- White: #FFFFFF
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #221A14;
+    background-color: #FFFDF7;
+    padding-bottom: 72px;
+}
+
+/* Typography Hierarchy */
+h1,
+h2,
+h3,
+h4,
+.brand-name {
+    font-family: "Fredoka", "Trebuchet MS", sans-serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+h4 {
+    font-size: 18px;
+}
+
+p,
+li,
+label {
+    max-width: 60ch;
+}
+
+a {
+    color: #C62828;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #8E0000;
+    text-decoration: underline;
+}
+
+/* Shared Layout Container */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+/* Sticky Header & Mobile-First Navigation */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FFC107;
+    border-bottom: 3px solid #F57C00;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 12px;
+}
+
+.brand-name {
+    font-size: 26px;
+    font-weight: 700;
+    color: #8E0000;
+}
+
+.brand-name:hover {
+    text-decoration: none;
+    color: #C62828;
+}
+
+.menu-toggle {
+    background-color: #C62828;
+    color: #FFFFFF;
+    border: 2px solid #8E0000;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {
+    background-color: #8E0000;
+}
+
+.nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 8px;
+}
+
+.nav-links.open-nav {
+    display: flex;
+}
+
+.nav-link {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    color: #221A14;
+    background-color: #FFF8E1;
+}
+
+.nav-link:hover,
+.nav-link.active-page {
+    background-color: #C62828;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #F57C00;
+    color: #FFFFFF;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.hero-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.hero-title {
+    color: #FFFFFF;
+}
+
+.hero-subtitle {
+    color: #FFF8E1;
+    font-size: 17px;
+}
+
+/* Call-to-Action Buttons */
+.cta-button {
+    display: inline-block;
+    background-color: #C62828;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 2px solid #8E0000;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #8E0000;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Menu Section */
+.menu-section {
+    padding-top: 36px;
+    padding-bottom: 36px;
+}
+
+.section-heading {
+    color: #8E0000;
+    margin-bottom: 8px;
+}
+
+.section-intro {
+    color: #5C4938;
+    margin-bottom: 20px;
+}
+
+/* Category Filter Bar */
+.category-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 28px;
+}
+
+.filter-btn {
+    background-color: #FFF8E1;
+    color: #221A14;
+    border: 2px solid #F57C00;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active-filter {
+    background-color: #F57C00;
+    color: #FFFFFF;
+}
+
+.menu-category {
+    margin-bottom: 28px;
+}
+
+.category-title {
+    color: #C62828;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #FFC107;
+}
+
+/* Menu Grid & Cards */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+.menu-card {
+    background-color: #FFF8E1;
+    border: 1px solid #E6CFA0;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(34, 26, 20, 0.08);
+}
+
+.menu-card:hover {
+    border-color: #F57C00;
+    background-color: #FFECB3;
+}
+
+.item-name {
+    color: #221A14;
+}
+
+.item-price {
+    color: #8E0000;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.add-btn {
+    background-color: #F57C00;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 40px;
+}
+
+.add-btn:hover {
+    background-color: #C62828;
+}
+
+.alt-btn {
+    background-color: #C62828;
+}
+
+.alt-btn:hover {
+    background-color: #8E0000;
+}
+
+/* Cart & Pre-Order Section */
+.cart-section {
